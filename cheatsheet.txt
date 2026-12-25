@@ -1,0 +1,25 @@
+PYTHON BASICS
+
+print("text")              -> output to screen
+variable = value           -> store a value
+input("question")          -> ask user, returns string (text)
+int(input("question"))     -> ask user, returns integer (number)
+
+if condition:
+    code                   -> runs if True (indent = 4 spaces)
+else:
+    code                   -> runs otherwise
+
+for i in range(1, 4):      -> repeats 3 times (i = 1, 2, 3; 4 is excluded)
+    code
+
+GIT CYCLE
+git status                 -> see changes
+git add <file>             -> stage file
+git commit -m "message"    -> save snapshot (English message)
+git push                   -> upload to GitHub
+
+TERMINAL
+pwd                        -> current path
+ls -la                     -> list all files (l=long, a=all incl. .git)
+python file.py             -> run script
